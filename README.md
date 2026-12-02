@@ -35,7 +35,7 @@ Technologies Used
 Python, Flask, SQLite, REST API,
 Requests, Matplotlib and CSV.
 
- Execution
+Execution Steps -
 Install the required dependinces using:
 pip install -r requirements.txt
 Run each Python program from its respective folder.
