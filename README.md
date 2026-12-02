@@ -29,13 +29,18 @@ Question 2 – Data Processing and Visualization
 
  Question 5 – Most Complex Database Code
   Project: Workflow
-  GitHub: 
+  GitHub: https://github.com/Manoj-005/Work-Flow
 
 Technologies Used
 Python, Flask, SQLite, REST API,
 Requests, Matplotlib and CSV.
 
  Execution
-Install the required packages using:
+Install the required dependinces using:
 pip install -r requirements.txt
-Refer to each question folder for execution instructions.
+Run each Python program from its respective folder.
+For Question 2, start the Flask API server first:
+python api_server.py
+Then open another terminal and run:
+python student_scores.py
+For Questions 1 and 3, run their respective Python scripts.
